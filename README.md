@@ -19,3 +19,5 @@ The game is not 100% ready, it can still show unfinished parts or even testing p
 
 ### IMPORTANT
 The game IS unfinished. I don't work on it all the time, because I don't have all time available. I might or might not be working on it right now.
+
+**This license applies to all commits in this repository, including those prior to the commit that added this file.**
